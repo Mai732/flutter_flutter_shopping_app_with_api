@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "455171637120",
+    "project_id": "finalproject-22e52",
+    "storage_bucket": "finalproject-22e52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455171637120:android:92a73f3a665b8c5297cb65",
+        "android_client_info": {
+          "package_name": "com.example.final_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoNQlrF-EuEeeJutOwX5TbEbTw-0L6pyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455171637120:android:6a4eb2b1e85cf99397cb65",
+        "android_client_info": {
+          "package_name": "com.example.finalproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoNQlrF-EuEeeJutOwX5TbEbTw-0L6pyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455171637120:android:6c5080e7ad1960ba97cb65",
+        "android_client_info": {
+          "package_name": "com.example.flutter_shopping_app_with_api"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoNQlrF-EuEeeJutOwX5TbEbTw-0L6pyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455171637120:android:9616d2161440151f97cb65",
+        "android_client_info": {
+          "package_name": "com.example.flutter_stripe_payment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoNQlrF-EuEeeJutOwX5TbEbTw-0L6pyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

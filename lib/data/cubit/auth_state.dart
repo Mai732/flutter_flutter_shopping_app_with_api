@@ -1,0 +1,13 @@
+import 'package:either_dart/either.dart';
+
+abstract class AuthState {}
+
+class AuthInitState extends AuthState {}
+
+class AuthLoadingState extends AuthState {}
+
+class AuthRequestSuccessState extends AuthState {
+  final Either<String, String> response;
+  
+  AuthRequestSuccessState(this.response);
+}
